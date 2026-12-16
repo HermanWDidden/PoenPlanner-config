@@ -100,7 +100,7 @@
     "BankName": "Rabobank",
     "Country": "NL",
     "ExportType": "Web",
-    "CsvFormatNotes": "",
+    "CsvFormatNotes": "Let op: In de Rabo-app kan je alleen een pdf exporteren. PoenPlanner kan deze niet importeren. De Rabo-app is erg onduidelijk hierover. Advies: gebruik de Rabo website.",
     "Steps": [
       "Log in bij Rabo Online Bankieren.",
       "Klik links de knop 'Betalen'.",

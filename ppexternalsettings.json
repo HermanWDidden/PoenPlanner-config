@@ -16,5 +16,6 @@
   "showKInUserSettingsInd": "N",
   "useSocialProofDuringOnboardingInd": "N",
   "aggressivePaywallInd": "N",
-  "onboardingCatHelpMinUncategorizedPercentage": "5"
+  "onboardingCatHelpMinUncategorizedPercentage": "5",
+  "generatePlanShowFullAccountName": "Y"
 }

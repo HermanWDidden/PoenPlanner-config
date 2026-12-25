@@ -11,11 +11,9 @@
   "showCBDiagPopupInd": "N",
   "showTotalSavingsPerMonthInd": "Y",
   "onboardingMatchAnimationSpeed": "200",
-  "onboardingAskConfirmQuestionPercentage": "90",
   "aiHelpKeepConversationInd": "Y",
   "showKInUserSettingsInd": "N",
   "useSocialProofDuringOnboardingInd": "N",
-  "aggressivePaywallInd": "N",
   "onboardingCatHelpMinUncategorizedPercentage": "5",
   "generatePlanShowFullAccountName": "Y"
 }
